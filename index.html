@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Mihir Sinha | Web Designer & Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Ambient Glow Background -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#" class="logo">Mihir<span class="dot">.</span></a>
+      
+      <!-- Mobile Hamburger Toggle -->
+      <button class="mobile-toggle" id="menuToggle" aria-label="Open Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#process" class="nav-link">Workflow</a>
+        <a href="#standards" class="nav-link">Assurances</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#terms" class="nav-link">Terms</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero">
+    <div class="container">
+      
+      <!-- Profile Avatar -->
+      <div class="hero-avatar-wrap">
+        <img src="assets/profile.jpg" alt="Mihir Sinha" class="hero-avatar" />
+        <span class="status-dot" title="Available for work"></span>
+      </div>
+
+      <div class="hero-badge">
+        <span class="status-indicator"></span>
+        Available for freelance projects & full-time roles
+      </div>
+
+      <h1 class="hero-title">
+        I design & build fast, beautiful <span class="gradient-text">websites for your business.</span>
+      </h1>
+
+      <p class="hero-desc">
+        Hey, I'm Mihir! I create clean, modern, and 100% mobile-friendly websites that help brands attract more clients, convert visitors, and scale online.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">Featured Works</a>
+        <a href="https://wa.me/916200095451?text=Hi%20Mihir,%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20website%20project." target="_blank" class="btn btn-secondary">Chat on WhatsApp 💬</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Featured Projects Section -->
+  <section id="work" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Case Studies</p>
+        <h2 class="section-heading">Featured Projects</h2>
+      </div>
+
+      <div class="projects-container">
+        
+        <!-- Project 1: BMP Digital Library (Real Client) -->
+        <article class="project-card">
+          <div class="project-visual">
+            <img src="assets/library.png" alt="BMP Digital Library" />
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="badge">Live Client Work</span>
+              <span class="badge">Production Web App</span>
+            </div>
+            <h3>BMP Digital Library</h3>
+            <p>A full digital library interface designed and launched for a real business client to streamline student seat reservations and library membership management.</p>
+            <div class="project-link-wrap">
+              <a href="https://bmp-digitallibrary.netlify.app" target="_blank" class="text-link">
+                View Live Website <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Urban Fork (Concept Demo) -->
+        <article class="project-card reverse">
+          <div class="project-visual">
+            <img src="assets/restaurant.png" alt="Urban Fork Restaurant" />
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="badge">UI/UX Concept</span>
+              <span class="badge">Design Demo</span>
+            </div>
+            <h3>Urban Fork Culinary Studio</h3>
+            <p>A high-end concept restaurant landing page featuring an online food menu, modern dining aesthetics, and instant reservation touchpoints.</p>
+            <div class="project-link-wrap">
+              <a href="https://urbanforkbymihir.netlify.app/" target="_blank" class="text-link">
+                View Live Demo <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Work Process Section -->
+  <section id="process" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Workflow</p>
+        <h2 class="section-heading">How I Deliver Your Project</h2>
+        <p class="section-desc">A structured and transparent process from concept to live deployment.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <span class="step-num">01</span>
+          <h3>Requirement & Scope</h3>
+          <p>Understanding your business objectives, target audience, and layout requirements via direct discussion.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">02</span>
+          <h3>Interface Design & UI</h3>
+          <p>Crafting modern, conversion-focused wireframes with clean typography and responsive layouts.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">03</span>
+          <h3>Frontend Development</h3>
+          <p>Writing semantic HTML, modern CSS, and lightweight JavaScript optimized for all screen sizes.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">04</span>
+          <h3>Testing & Live Launch</h3>
+          <p>Cross-device testing, speed checks, Netlify live deployment, and final client walkthrough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Quality Standards & Assurances -->
+  <section id="standards" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Commitment</p>
+        <h2 class="section-heading">Standards & Assurances</h2>
+      </div>
+
+      <div class="standards-grid">
+        <div class="standard-item">
+          <div class="standard-icon">⚡</div>
+          <div>
+            <h4>Fast Turnaround</h4>
+            <p>24 to 48 hour delivery for landing pages without compromising visual quality.</p>
+          </div>
+        </div>
+        <div class="standard-item">
+          <div class="standard-icon">🛡️</div>
+          <div>
+            <h4>Preview Before Final Payment</h4>
+            <p>Review the fully functioning demo on a live link before concluding final deliverables.</p>
+          </div>
+        </div>
+        <div class="standard-item">
+          <div class="standard-icon">📱</div>
+          <div>
+            <h4>Cross-Device Optimization</h4>
+            <p>Tested fluid responsiveness across standard smartphones, tablets, and desktop resolutions.</p>
+          </div>
+        </div>
+        <div class="standard-item">
+          <div class="standard-icon">🔍</div>
+          <div>
+            <h4>SEO & Search Indexing</h4>
+            <p>Clean semantic markup structured for smooth indexing on Google Search Console.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Pricing Section -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        
+        <!-- Limited Slots Live Badge -->
+        <div class="slots-badge">
+          <span class="pulse-dot"></span>
+          <span>Only 3 Project Slots Available This Month</span>
+        </div>
+
+        <p class="section-tag">Limited Period Offer</p>
+        <h2 class="section-heading">Choose Your Website Plan</h2>
+        <p class="section-desc">Get professional websites at direct promotional rates with heavy combo savings.</p>
+      </div>
+
+      <div class="pricing-grid">
+        
+        <!-- Plan 1: Starter (1-Page) -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="plan-tag">Starter Plan</span>
+            <h3>1-Page Quick Website</h3>
+            <div class="price-wrap">
+              <span class="old-price">₹4,999</span>
+              <div class="price">₹3,499</div>
+              <span class="discount-pill">30% OFF</span>
+            </div>
+            <p class="delivery-time">⏱️ Ready in 24–48 Hours</p>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Modern single-page responsive layout</li>
+            <li>✓ Photo gallery & service showcase</li>
+            <li>✓ Direct WhatsApp & Call buttons</li>
+            <li>✓ 100% Mobile & tablet friendly</li>
+            <li>✓ Free live hosting setup</li>
+            <li class="deal-highlight">🎁 <strong>Bundle Deal:</strong> Get Add-on at ₹500 OFF (Only ₹1,499)</li>
+          </ul>
+          <a href="https://wa.me/916200095451?text=Hi%20Mihir,%20I%20want%20the%201-Page%20Website%20plan%20(30%25%20OFF%20-%20₹3,499)" target="_blank" class="btn btn-secondary full-width">Claim 30% OFF Deal</a>
+        </div>
+
+        <!-- Plan 2: Complete Business Website -->
+        <div class="pricing-card featured">
+          <div class="popular-badge">🔥 Limited Offer • Best Value</div>
+          <div class="pricing-header">
+            <span class="plan-tag">Complete Plan</span>
+            <h3>Full Business Website</h3>
+            <div class="price-wrap">
+              <span class="old-price">₹9,999</span>
+              <div class="price">₹6,999</div>
+              <span class="discount-pill hot">30% OFF</span>
+            </div>
+            <p class="delivery-time">⏱️ Ready in 3–5 Days</p>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Multi-section complete custom website</li>
+            <li>✓ Interactive UI & smooth animations</li>
+            <li>✓ Working contact form for client leads</li>
+            <li>✓ Fast loading speed on all devices</li>
+            <li>✓ Free live hosting & lifetime support</li>
+            <li class="deal-highlight gold">🔥 <strong>Super Deal:</strong> Get Add-on at ₹1,000 OFF (Only ₹999)</li>
+          </ul>
+          <a href="https://wa.me/916200095451?text=Hi%20Mihir,%20I%20want%20the%20Full%20Business%20Website%20plan%20(30%25%20OFF%20-%20₹6,999)" target="_blank" class="btn btn-primary full-width">Claim 30% OFF Deal</a>
+        </div>
+
+        <!-- Plan 3: Add-on Service -->
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <span class="plan-tag">Add-on Service</span>
+            <h3>Google & Domain Setup</h3>
+            <div class="price-wrap">
+              <span class="old-price">₹2,999</span>
+              <div class="price">₹1,999</div>
+              <span class="discount-pill">33% OFF</span>
+            </div>
+            <p class="delivery-time">⏱️ Live in 24 Hours</p>
+          </div>
+          
+          <div class="combo-deals-box">
+            <p class="combo-title">🎯 Bundle & Save More:</p>
+            <div class="combo-row">
+              <span>With 1-Page Plan:</span>
+              <strong class="combo-rate">₹1,499 <span class="save-tag">(₹500 OFF)</span></strong>
+            </div>
+            <div class="combo-row hot">
+              <span>With Business Plan:</span>
+              <strong class="combo-rate highlight">₹999 <span class="save-tag hot">(₹1,000 OFF)</span></strong>
+            </div>
+          </div>
+
+          <ul class="plan-features compact">
+            <li>✓ Custom .com or .in domain connection</li>
+            <li>✓ Google Search Console indexing</li>
+            <li>✓ Free SSL Security (Safe https:// lock)</li>
+            <li>✓ Google Map location integration</li>
+            <li>✓ Social media link preview setup</li>
+          </ul>
+          <a href="https://wa.me/916200095451?text=Hi%20Mihir,%20I%20want%20to%20bundle%20the%20Google%20and%20Domain%20setup" target="_blank" class="btn btn-secondary full-width">Get Add-on Deal</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Milestone Payment Terms -->
+  <section class="section milestone-section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Payment Structure</p>
+        <h2 class="section-heading">Simple 50 / 50 Milestone Model</h2>
+        <p class="section-desc">Fair, safe, and transparent workflow for complete peace of mind.</p>
+      </div>
+
+      <div class="milestone-box">
+        <!-- Phase 1 -->
+        <div class="milestone-card">
+          <div class="milestone-badge">Phase 01</div>
+          <div class="milestone-icon">🚀</div>
+          <div class="milestone-percent">50% Advance</div>
+          <h4>Project Kickoff & Design</h4>
+          <p>Initial deposit to book your slot, finalize requirements, and start visual frontend development.</p>
+        </div>
+
+        <div class="milestone-divider">
+          <span>➔</span>
+        </div>
+
+        <!-- Phase 2 -->
+        <div class="milestone-card active">
+          <div class="milestone-badge highlight">Phase 02</div>
+          <div class="milestone-icon">🎉</div>
+          <div class="milestone-percent">50% On Completion</div>
+          <h4>Live Preview & Handover</h4>
+          <p>Final payment after you review the working live link, approve edits, and receive full assets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Tech Stack Section -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Capabilities</p>
+        <h2 class="section-heading">Skills & Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h4>Interface & UI Design</h4>
+          <p>Clean visual hierarchy, eye-catching layouts, and modern color schemes.</p>
+        </div>
+        <div class="skill-card">
+          <h4>Frontend Engineering</h4>
+          <p>Clean semantic HTML5, modern CSS3 layouts, and vanilla JavaScript DOM logic.</p>
+        </div>
+        <div class="skill-card">
+          <h4>Performance & Speed</h4>
+          <p>Fast page load metrics, image compression, and fluid mobile UX.</p>
+        </div>
+        <div class="skill-card">
+          <h4>Deployment & Tools</h4>
+          <p>Continuous deployment via Netlify, Git version control, and VS Code workflows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FAQ Section -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Frequently Asked Questions</p>
+        <h2 class="section-heading">Got Questions? I’ve Got Answers.</h2>
+        <p class="section-desc">Everything you need to know before we start working together.</p>
+      </div>
+
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How long will it take to complete my website?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>For a 1-Page Website (Starter Plan), delivery is within <strong>24 to 48 hours</strong> once content and requirements are provided. Full multi-section business websites usually take <strong>3 to 5 days</strong>.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do I need to pay the entire amount upfront?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No, not at all! We follow a transparent <strong>50/50 Milestone Model</strong>. You pay 50% advance to start the project and the remaining 50% only after reviewing the working live preview and giving your final approval.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Are there any hidden charges or recurring hosting costs?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Zero hidden fees. Free secure live hosting (SSL encrypted) is included with every package. The only third-party cost you'll ever have is your custom domain name registration (e.g. .com or .in via Hostinger/GoDaddy) if you choose to buy one.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I request changes or edits after the website is built?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes! Every package comes with <strong>unlimited design revisions</strong> during the draft phase to ensure you get exactly what your brand needs before final handover.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Will my website work smoothly on all mobile phones?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>100% yes. Every site is built mobile-first with high-speed performance, clean touch-friendly buttons, and seamless responsive layouts for phones, tablets, and desktops.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Terms & Working Assurances -->
+  <section id="terms" class="section">
+    <div class="container">
+      <div class="section-top text-center">
+        <p class="section-tag">Transparency & Trust</p>
+        <h2 class="section-heading">Terms & Working Policy</h2>
+        <p class="section-desc">Clear, mutual agreements to ensure a smooth project workflow.</p>
+      </div>
+
+      <div class="terms-grid">
+        <div class="term-card">
+          <div class="term-num">01</div>
+          <h4>Milestone Payments</h4>
+          <p>Projects initiate with a 50% advance deposit. The balance 50% is due only after full satisfaction and demo review on the live staging link.</p>
+        </div>
+        <div class="term-card">
+          <div class="term-num">02</div>
+          <h4>Content & Assets</h4>
+          <p>Clients are expected to provide essential branding materials (logo, images, service details) on time to maintain our promised delivery timeline.</p>
+        </div>
+        <div class="term-card">
+          <div class="term-num">03</div>
+          <h4>Full Ownership & Rights</h4>
+          <p>Upon final settlement, 100% ownership of source code, deployment credentials, and digital assets are handed over directly to you.</p>
+        </div>
+        <div class="term-card">
+          <div class="term-num">04</div>
+          <h4>Post-Launch Support</h4>
+          <p>Includes free post-launch support for minor text updates, bug fixes, and hosting stability assistance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-box">
+        <p class="section-tag">Let's Connect</p>
+        <h2>Ready to build something exceptional?</h2>
+        <p class="contact-subtitle">I'm currently accepting new projects. Send me a direct message and let's get started!</p>
+        
+        <div class="contact-methods">
+          <a href="mailto:mihirsinha085@gmail.com" class="contact-chip">
+            <span class="chip-label">Email Me</span>
+            <span class="chip-val">mihirsinha085@gmail.com ✉️</span>
+          </a>
+          <a href="https://wa.me/916200095451?text=Hi%20Mihir,%20I%20want%20to%20discuss%20a%20website%20project." target="_blank" class="contact-chip highlight">
+            <span class="chip-label">WhatsApp / Call</span>
+            <span class="chip-val">+91 6200095451 💬</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Mihir Sinha. Crafted with clean code & modern aesthetics.</p>
+      <div class="footer-links">
+        <a href="#work">Work</a>
+        <a href="#process">Workflow</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#terms">Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
